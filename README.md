@@ -12,7 +12,7 @@ Across 12 facilities, the average percentage change in water costs was -7.96%. A
 
 ## Run the analyses
 
-Place the course files `PackageChoiceData.csv` and `WaterCostData.csv` in the project directory. The datasets are excluded from Git. Run these commands from that directory.
+The repository includes [package choices for 310 households](PackageChoiceData.csv) and [water costs for 12 facilities](WaterCostData.csv). Run these commands from the project directory.
 
 ```sh
 python -m pip install numpy pandas scipy
