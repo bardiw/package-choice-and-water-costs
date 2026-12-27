@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.original.pdf
+EX_02.txt
+SMBA26-Exercises-2-Answer-sheet.docx
+SMBA26-Exercises-2.pdf
