@@ -1,6 +1,6 @@
 # Package choice and water costs
 
-Two hypothesis tests for Statistical Methods in Business Analytics, Exercise 2 (2026). The [answer sheet](SMBA26-Exercises-2-Answer.pdf) explains the results.
+Two hypothesis tests for Statistical Methods in Business Analytics. The [answer sheet](SMBA26-Exercises-2-Answer.pdf) explains the results.
 
 ## 2.1 Do households choose different package sizes?
 
